@@ -18,14 +18,14 @@
 * Анализ конверсии
 ![Анализ конверсии](dashboard_preview/dashboard2.png)
 
+* Активы
+![Активы](dashboard_preview/dashboard3.png)
+
 * Продажи
-![Продажи](dashboard_preview/dashboard3.png)
+![Продажи](dashboard_preview/dashboard4.png)
 
 * Детализация продаж
-![Детализация продаж](dashboard_preview/dashboard4.png)
-
-* Активы
-![Активы](dashboard_preview/dashboard5.png)
+![Детализация продаж](dashboard_preview/dashboard5.png)
 
 ## Структура репозитория
 * `auto_marketing_analysis.pbix` - рабочий файл дашборда Power BI 
